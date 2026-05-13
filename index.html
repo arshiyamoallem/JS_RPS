@@ -4,9 +4,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rock-Paper-Scissors</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </head>
-<body onload="play()">
+<body onLoad="defaultDisplay()">
     <h1>Rock Paper Scissors</h1>
+    <div id="resultDisplay"></div>
+    <div id="displays">
+        <div id="playerDisplay">
+            <p>Player</p>
+            <div id="PlayerImage"></div>
+        </div>
+        <div id="computerDisplay">
+            <p>Computer</p>
+            <div id="ComputerImage"></div>
+        </div>
+    </div>
+    
+    <div id ="choices">
+        <button onclick="playGame('rock')"><img src="images/rock.png" alt="rock"></button>
+        <button onclick="playGame('paper')"><img src="images/paper.png" alt="paper"></button>
+        <button onclick="playGame('scissors')"><img src="images/scissors.png" alt="scissors"></button>
+    </div>
+
 </body>
 </html>
